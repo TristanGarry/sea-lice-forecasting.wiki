@@ -1,1 +1,1 @@
-Welcome to the sea-lice-forecasting wiki!
+Here I will keep records of background research, ideas, and overall design decisions
