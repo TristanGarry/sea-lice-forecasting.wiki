@@ -7,10 +7,22 @@ If you're really new or just need a refresher on the tools being used here, here
 ***
 
 
-The first thing that you'll have to do is install the latest distribution of Anaconda, which can be found [here](https://www.anaconda.com/distribution/). Anaconda is an easy way to get started on data science in Python and allows for easier package management when all you want to do is focus on the data. Install the Anaconda version for Python 3.*, this repo uses Python 3.6 but newer distributions of Anaconda should be backwards compatible.
+The first thing that you'll have to do is install the latest distribution of Anaconda, which can be found [here](https://www.anaconda.com/distribution/). Anaconda is an easy way to get started on data science in Python and allows for easier package management when all you want to do is focus on the data. Install the Anaconda version for Python 3.*; this repo uses Python 3.6 but newer distributions of Anaconda should be backwards compatible.
 
 ![Anaconda installer](https://github.com/TristanGarry/sea-lice-forecasting/blob/master/supporting/anaconda_download_image.png)
 
+
+Check that the Anaconda installation went smoothly by running the following command in a terminal:
+
+```
+conda -V
+```
+
+You should get some output similar to:
+
+```
+conda 4.7.12
+```
 
 ***
 
@@ -18,9 +30,28 @@ The first thing that you'll have to do is install the latest distribution of Ana
 Next, you'll want a copy of this repository on your computer. Open up a terminal (sorry Windows folks this setup is for UNIX users) and navigate to the directory that you would like to copy this repo to. Copy the following command into terminal to clone (copy) the repo to your current directory:
 
 ```
-git clone https://github.com/TristanGarry/sea-lice-forecasting.git
+git clone https://github.com/TristanGarry/sea-lice-forecasting.git && cd sea-lice-forecasting
 ```
 
+***
 
+Now you should have Anaconda installed and a directory named sea-lice-forecasting containing all my code. The last step is to install the packages necessary to run deep learning models in Python. From the sea-lice-forecasting directory, run the following command:
 
+```
+sh setup/env_setup.sh
+```
 
+It'll prompt you on whether you want to continue; if you do, type "y" or "Y". The script should now create a virtual environment that contains everything required to run deep learning models and perform data analysis in Python. If something went wrong here, check out [Anaconda's documentation](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) on creating virtual environments from .yml files. 
+
+***
+
+You should now be ready to dive in, start up your virtual environment and open up a Jupyter notebook by running:
+
+```
+conda env sea-
+jupyter notebook
+```
+
+Navigate to prelim_model_testing.ipynb and explore!
+
+PS. if you plan on diving into Jupyter notebooks I highly recommend configuring your notebooks using the third-party [Jupyter Notebook extensions](https://towardsdatascience.com/jupyter-notebook-extensions-517fa69d2231) (They are already installed in your virtual environment if everything above went smoothly).
