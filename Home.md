@@ -48,10 +48,17 @@ It'll prompt you on whether you want to continue; if you do, type "y" or "Y". Th
 You should now be ready to dive in, start up your virtual environment and open up a Jupyter notebook by running:
 
 ```
-conda env sea-
+conda activate sealice-env
 jupyter notebook
 ```
 
 Navigate to prelim_model_testing.ipynb and explore!
 
-PS. if you plan on diving into Jupyter notebooks I highly recommend configuring your notebooks using the third-party [Jupyter Notebook extensions](https://towardsdatascience.com/jupyter-notebook-extensions-517fa69d2231) (They are already installed in your virtual environment if everything above went smoothly).
+
+***
+
+### Things to keep in mind
+
+We're using a virtual environment to keep track of all of our packages here, this means that the environment must be activated in order to use the packages installed inside of it. The code above starts the virtual environment before starting up your Jupyter notebook, don't forget to do that when you want to use all the packages you just installed!
+
+If you plan on diving into Jupyter notebooks I highly recommend configuring your notebooks using the third-party [Jupyter Notebook extensions](https://towardsdatascience.com/jupyter-notebook-extensions-517fa69d2231) (They are already installed in your virtual environment if everything above went smoothly). If you're new to Python for data science, [this](https://towardsdatascience.com/a-beginners-guide-to-python-for-data-science-60ef022b7b67) Medium article does a good job of describing some important beginner information.
