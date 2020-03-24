@@ -1,8 +1,10 @@
 ## Getting started
 
-Alright, so you want to run the work in this repo. Since the repo is currently in exploratory stages, all of the following installations will include all packages required to make your life easier when exploring data in Python. This includes things like Jupyter notebook extensions and many data science packages that are not explicitely called in the code in this repo. If you don't want that then take a look at setup/environment.yml to pick what packages you want to install. 
+So you want to run the work in this repo. Since the repo is currently in exploratory stages, all of the following installations will include all packages required to make your life easier when exploring data in Python. This includes things like Jupyter notebook extensions and many data science packages that are not explicitely called in the code in this repo. If you don't want all of that then take a look at setup/environment.yml to pick what packages you want to install. 
 
 If you're really new or just need a refresher on the tools being used here, here's some documentation on [using the terminal](https://help.ubuntu.com/community/UsingTheTerminal) (take a look at the part about Files & Directory Commands) and [cloning git repositories](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository).
+
+Keep in mind that this installation is specifically for MacOS. Installation will be similar for Linux, and sorry to Windows users but I'm not sure what the best method for getting this code running would be. 
 
 ***
 
