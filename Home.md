@@ -54,7 +54,7 @@ conda activate sealice-env
 jupyter notebook
 ```
 
-Navigate to prelim_model_testing.ipynb and explore!
+Navigate to evaluate_all_models.ipynb to explore the results, or go into one of the model directories to look at a specific model.
 
 
 ***
