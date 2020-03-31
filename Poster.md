@@ -1,1 +1,0 @@
-As part of the undergrad thesis evaluations, all undergrads in the ecology department doing their honours thesis took part in a research fair. Unfortunately due to COVID-19, the in-person research fair did not take place but you can take a look at my poster that was uploaded online [here](https://tristangarry.github.io/sea-lice-forecasting/pdfs/Tristan_Garry_Poster_EEB498.pdf). 
