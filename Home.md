@@ -1,6 +1,8 @@
 ## Getting started
 
-So you want to run the work in this repo. Since the repo is currently in exploratory stages, all of the following installations will include all packages required to make your life easier when exploring data in Python. This includes things like Jupyter notebook extensions and many data science packages that are not explicitely called in the code in this repo. If you don't want all of that then take a look at setup/environment.yml to pick what packages you want to install. 
+All of the following installations will include all packages required to make your life easier when exploring data in Python. This includes things like Jupyter notebook extensions and many data science packages that are not explicitely called in the code in this repo. If you don't want all of that then take a look at setup/environment.yml to pick what packages you want to install. 
+
+You should be able to run all of the code locally except for the code in the automl folder. To be able to properly run automl, models must be registered through Microsoft Azure and associated with whatever compute instance you have running through them. I looked into this briefly and didn't find a way to get the models to run on a non-Azure compute. If you find a way to run these models either from the model pickle files or from the jupyter notebooks please let me know as I would be very interested in being able to do this. 
 
 If you're really new or just need a refresher on the tools being used here, here's some documentation on [using the terminal](https://help.ubuntu.com/community/UsingTheTerminal) (take a look at the part about Files & Directory Commands) and [cloning git repositories](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository).
 
